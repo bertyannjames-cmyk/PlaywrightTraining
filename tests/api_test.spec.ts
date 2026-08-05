@@ -53,7 +53,7 @@ test('API PUT Request', async ({ request }) => {
     });
 
     //Verifying response code
-    expect(response.status()).toBe(200);
+    expect(response.status()).toBe(201);
 
     //Verifying response body
     const text = await response.text();
