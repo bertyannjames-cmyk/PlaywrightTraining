@@ -8,6 +8,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "@faker-js/faker": "^10.5.0",
     "@playwright/test": "^1.46.1",
     "@types/node": "^22.20.1",
     "playwright": "^1.46.1",

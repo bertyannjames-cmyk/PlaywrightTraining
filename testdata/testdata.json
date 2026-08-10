@@ -1,0 +1,24 @@
+{
+    "Data":{
+        "Homepageurl": "https://demo.moodle.net/",
+        "Loginpageurl": "https://sandbox.moodledemo.net/login/index.php?loginredirect=1",
+        "reportpageurl":"https://sandbox.moodledemo.net/report/view.php?courseid=1",
+        "Apiurl":"https://reqres.in",
+        "regemail":"eve.holt@reqres.in",
+        "regpassword":"pistol",
+        "loginemail":"eve.holt@reqres.in",
+        "loginpassword":"cityslicka",
+        "createuser":"morpheus",
+        "createuserjob":"leader",
+        "updateuser":"morpheus",
+        "updateuserjob":"zion resident",
+        "admin":"admin",
+        "adminpass":"sandbox24",
+        "coursename":"Course 10",
+        "courseshortname":"A10",
+        "courseid":"41",
+        "fullsitename":"Moodle 4.5 sandbox demo5",
+        "eventname":"Event 7",
+        "reportname":"Competency breakdown"
+    }
+}
